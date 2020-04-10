@@ -1,0 +1,1 @@
+Descriptions of all beasts found in the game
